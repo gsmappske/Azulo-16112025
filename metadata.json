@@ -1,0 +1,5 @@
+{
+  "name": "Azulo Prototype - V6- superadmin",
+  "description": "A modern, AI-powered ERP (Enterprise Resource Planning) dashboard built with React and Tailwind CSS. It provides modules for sales, inventory, and customer management, featuring an intelligent assistant powered by the Gemini API to answer data-driven questions in natural language.",
+  "requestFramePermissions": []
+}
